@@ -122,7 +122,6 @@ export default function PortafolioDeveloperPage() {
   const categorias = ["Todos", "Automatización", "Redes & Monitoreo", "Full-Stack"];
 
   const proyectosFiltrados = filtroCategoria === "Todos" ? PROYECTOS : PROYECTOS.filter((p) => p.categoria === filtroCategoria);
-  const fecha = new Date().getFullYear();
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 selection:bg-emerald-500/30 selection:text-emerald-200 font-sans">
@@ -301,7 +300,7 @@ export default function PortafolioDeveloperPage() {
       </main>
 
       <footer className="border-t border-slate-800/80 py-8 text-center text-xs font-mono text-slate-500">
-        Construido con Next.js & Tailwind CSS • {PERFIL.nombre} ({fecha})
+        Construido con Next.js & Tailwind CSS • {PERFIL.nombre} (2026)
       </footer>
 
       {proyectoActivo && (
