@@ -348,12 +348,18 @@ export default function PortafolioDeveloperPage() {
               </ul>
             </div>
 
-            <div className="flex flex-wrap gap-1.5 pt-2 border-t border-slate-800">
-              {proyectoActivo.stack.map((tech) => (
-                <span key={tech} className="text-xs font-mono px-2.5 py-1 rounded-md bg-slate-950 text-emerald-300 border border-slate-800">
-                  {tech}
-                </span>
-              ))}
+            <div className="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border border-slate-800">
+              <div className="flex flex-wrap gap-1.5">
+                {proyectoActivo.stack.map((tech) => (
+                  <span key={tech} className="text-xs font-mono px-2.5 py-1 rounded-md bg-slate-950 text-emerald-300 border border-slate-800">
+                    {tech}
+                  </span>
+                ))}
+              </div>
+
+              <a href={proyectoActivo.repoUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-mono font-bold text-xs transition-colors">
+                <FolderGit2 className="h-4 w-4" /> Ver código en Github
+              </a>
             </div>
           </div>
         </div>
