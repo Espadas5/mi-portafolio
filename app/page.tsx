@@ -36,11 +36,11 @@ const PROYECTOS: Proyecto[] = [
     descripcion: "Aplicación web que reemplaza el proceso manual de impresión y escaneo. Permite seleccionar plantillas oficiales (Entrega, Recibo, Entrega Grupal), capturar firmas táctiles desde PC o celular y genera el PDF oficial listo para archivar / imprimir.",
     impacto: "Eliminación del 100% de impresiones de responsivas y respaldo digital centralizado.",
     arqutectura: [
-      "Renderizado dinámico de tablas y variables en plantillas .docx mediante docxpl y Jinja2.",
+      "Renderizado dinámico de tablas y variables en plantillas .docx mediante docxtpl y Jinja2.",
       "Lienzo de firma táctil en HTML5 Canvas con exportación PNG transparente en Base64.",
       "Conversión automatizada a PDF e historial persistente en SQLite.",
     ],
-    stack: ["Next.js", "TypeScript", "FastAPI", "Python", "docxpl", "HTML5 Canvas", "SQLite"],
+    stack: ["Next.js", "TypeScript", "FastAPI", "Python", "docxtpl", "HTML5 Canvas", "SQLite"],
     captura: "/capturas/responsivas.png",
     repoUrl: "https://github.com/espadas5/generador-responsivas",
     icono: <FileText className="h-5 w-5 text-emerald-400" />
