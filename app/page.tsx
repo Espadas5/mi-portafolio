@@ -59,7 +59,7 @@ const PROYECTOS: Proyecto[] = [
     ],
     stack: ["Python", "Asyncio", "Sockets", "FastAPI", "Next.js", "Tailwind CSS", "SQLite"],
     captura: "/capturas/croquis.png",
-    repoUrl: "https://github.com/espadas5/croquis-interactivo",
+    repoUrl: "https://github.com/espadas5/croquis-operacion",
     icono: <Network className="h-5 w-5 text-cyan-400" />
   }, 
   {
